@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --green-dark: #4A5D23;
+  --green-medium: #6B7F3F;
+  --green-accent: #84A98C;
+  --cream-bg: #F8F6ED;
+  --white: #ffffff;
+  --text-primary: #2D2A26;
+  --error: #c62828;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-page {
+  background-color: var(--cream-bg);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* === Logo + Brand Name === */
+.login-box {
+  margin: auto;                 /* ← Add this */
+  z-index: 10;
+  background: var(--white);
+  border-radius: 24px;
+  padding: 50px 48px 45px;
+  max-width: 460px;
+  width: 100%;
+  box-shadow: 
+    0 20px 60px -12px rgba(74, 93, 35, 0.15),
+    0 8px 25px -8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(74, 93, 35, 0.06);
+}
+
+.logo-box img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--green-dark);
+  letter-spacing: 0.5px;
+}
+
+/* === Decorative Leaves === */
+.leaves-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 34%;
+  z-index: 5;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.leaves-left {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 26%;
+  z-index: 5;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* === Centered Premium Card === */
+.login-box {
+  z-index: 10;
+  background: var(--white);
+  border-radius: 24px;
+  padding: 50px 48px 45px;
+  max-width: 460px;
+  width: 100%;
+  box-shadow: 
+    0 20px 60px -12px rgba(74, 93, 35, 0.15),
+    0 8px 25px -8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(74, 93, 35, 0.06);
+}
+
+h1 {
+  color: var(--green-dark);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--green-dark);
+  font-size: 15.5px;
+  margin-bottom: 32px;
+  opacity: 0.85;
+}
+
+/* === Form Inputs === */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  color: var(--green-dark);
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #E8E4D9;
+  border-radius: 12px;
+  background: var(--white);
+  font-size: 15.5px;
+  transition: var(--transition);
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--green-medium);
+  box-shadow: 0 0 0 4px rgba(107, 127, 63, 0.12);
+}
+
+/* === Premium Login Button (Inside Card) === */
+.login-link-btn {
+  width: 100%;
+  background: var(--green-medium);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 6px 18px rgba(74, 93, 35, 0.25);
+}
+
+.login-link-btn:hover {
+  background: var(--green-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(74, 93, 35, 0.3);
+}
+
+.login-link-btn:active {
+  transform: translateY(0);
+}
+
+/* === Forgot + Switch Links === */
+.forgot {
+  background: #E8F5E8;
+  color: var(--green-dark);
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 4px 0 12px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.forgot:hover {
+  background: #D4E8D4;
+}
+
+.signup-line {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.signup-page-btn {
+  background: var(--white);
+  border: 2px solid var(--green-dark);
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green-dark);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: var(--transition);
+}
+
+.signup-btn:hover {
+  background: var(--cream-bg);
+  border-color: var(--green-medium);
+  transform: translateY(-1px);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .login-page {
+    padding: 30px 15px;
+    align-items: flex-start;
+  }
+  
+  .login-box {
+    padding: 38px 28px 32px;
+    margin-top: 50px;
+  }
+  
+  .logo-box {
+    top: 20px;
+    left: 20px;
+  }
+  
+  .brand-name {
+    font-size: 18px;
+  }
+  
+  .leaves-left {
+    display: none;
+  }
+  
+  .leaves-top {
+    width: 42%;
+  }
+}
