@@ -9,7 +9,7 @@ function PlantModal({ plant, onClose }) {
 
   const handleAddToGarden = () => {
     addPlant(plant);
-    alert(`${plant.common_name || 'Plant'} has been added to your garden! 🌱`);
+    alert(`${plant.common_name} has been added to your garden! 🌱`);
     onClose();
   };
 
